@@ -1,0 +1,12 @@
+{
+	"mcpServers": {
+		"pylance mcp server": {
+			"type": "http",
+			"transport": "http",
+			"url": "http://localhost:64992/stream",
+			"headers": {
+				"authorization": "b16073744af6f5565f0a8f9e2e2e413770d7c2674b49a6e74da13ce0c6364dc7"
+			}
+		}
+	}
+}
